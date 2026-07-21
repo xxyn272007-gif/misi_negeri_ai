@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732532875277",
+    "project_id": "misi-negeri-ai-abil",
+    "storage_bucket": "misi-negeri-ai-abil.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732532875277:android:31dfdbf44cd440487cb544",
+        "android_client_info": {
+          "package_name": "com.example.misi_negeri_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR-mdE31f2aCuKftrSvpo3uljD6mRyJ_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
